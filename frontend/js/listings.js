@@ -2,7 +2,7 @@ function createCard(provider) {
     return `
         <article class="provider-card">
             <span class="provider-badge">${provider.category}</span>
-            <h3>${provider.name}</h3>
+            <h3><a href="profile.html?id=${provider.id}">${provider.name}</a></h3>
             <p>${provider.specialty}</p>
             <p class="provider-location">${provider.area}, ${provider.city}</p>
             <p>${provider.experience} years of experience</p>

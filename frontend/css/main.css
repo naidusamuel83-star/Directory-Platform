@@ -4,6 +4,7 @@
     --color-bg: #ffffff;
     --color-surface: #f4f6fa;
     --font-main: "Segoe UI", Arial, sans-serif;
+    --color-border: #e5e7eb;
 }
 
 *, *::before, *::after {
@@ -16,4 +17,36 @@ body {
     color: var(--color-text);
     background: var(--color-bg);
     line-height: 1.6;
+}
+
+ header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:1rem 2rem;
+    border-bottom: 8px solid var(--color-border); 
+} 
+
+.site-name {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+nav a:hover {
+    color: var(--color-primary);
 }

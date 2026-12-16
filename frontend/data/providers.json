@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "name": "Demo Tutor 1",
+        "category": "tutor",
+        "city": "bengaluru",
+        "area": "Indiranagar",
+        "specialty": "Mathematics and Physics",
+        "experience": 6,
+        "fee": 500,
+        "languages": ["English", "Kannada"]
+    },
+    {
+        "id": 2,
+        "name": "Demo Doctor 1",
+        "category": "doctor",
+        "city": "hyderabad",
+        "area": "Madhapur",
+        "specialty": "General Physician",
+        "experience": 10,
+        "fee": 400,
+        "languages": ["English", "Telugu", "Hindi"]
+    }
+]

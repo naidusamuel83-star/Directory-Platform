@@ -19,6 +19,7 @@ body {
     line-height: 1.6;
 }
 
+/* ===== Header and Navigation ===== */
  header {
     display: flex;
     justify-content: space-between;
@@ -51,6 +52,7 @@ nav a:hover {
     color: var(--color-primary);
 }
 
+/* ===== Hero ===== */
 .hero {
     padding: 4rem 2rem;
     text-align: center;
@@ -78,6 +80,7 @@ nav a:hover {
     margin-top: 2rem;
 }
 
+/* ====== Categories =====  */
 .categories {
     max-width:  1000px;
     margin: 0 auto;
@@ -123,4 +126,34 @@ nav a:hover {
     color: var(--color-primary);
     font-weight: 600;
     text-decoration: none;
+}
+
+/* ===== How it works =====  */
+.how-it-works {
+    max-width:  1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;    
+}
+
+.how-it-works h2 {
+    text-align: center;
+}
+
+.how-it-works ol {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.how-it-works li {
+    padding: 1.5rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+}
+
+.how-it-works h3 {
+    margin-top: 0;
 }

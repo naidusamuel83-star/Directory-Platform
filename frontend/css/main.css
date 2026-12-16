@@ -172,3 +172,28 @@ footer {
 footer p {
     margin: 0.25rem 0;
 }
+
+/* ===== Listings ===== */
+.listings {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.provider-location,
+.provider-badge {
+    text-transform: capitalize;
+}
+
+.categorory-card, .provider-card {
+    padding: 1.5rem;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+}
